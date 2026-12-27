@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "CroAlquileres",
+    "slug": "croalquileres-v2",
+    "version": "2.0.0",
+    "icon": "./assets/icon.png",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permití el acceso para agregar fotos de tu alojamiento.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "imageWidth": 115,
+          "backgroundColor": "#6559D6"
+        }
+      ]
+    ],
+    "scheme": "croalquileres"
+  }
+}

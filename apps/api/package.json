@@ -1,0 +1,27 @@
+{
+  "name": "@cro/api",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@cro/shared": "*",
+    "bcryptjs": "^3",
+    "cors": "^2",
+    "dotenv": "^17",
+    "express": "^5",
+    "express-rate-limit": "^8",
+    "helmet": "^8",
+    "mongoose": "^9",
+    "nodemailer": "^11.3.0",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.35.6",
+    "swagger-ui-express": "^5",
+    "tsx": "^4",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2",
+    "@types/express": "^5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/swagger-ui-express": "^4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "croalquileres-v2",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run api\" \"npm run web\"",
+    "web": "npm run web -w apps/mobile",
+    "mobile": "npm start -w apps/mobile",
+    "api": "tsx watch apps/api/src/server.ts",
+    "start": "tsx apps/api/src/server.ts",
+    "seed": "tsx apps/api/src/seed.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && npm run build -w apps/mobile",
+    "format": "prettier --write \"apps/**/*.{ts,tsx}\" \"packages/**/*.ts\"",
+    "seed:demo": "tsx apps/api/src/demo.ts"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "concurrently": "^9",
+    "prettier": "^3",
+    "vitest": "^4",
+    "supertest": "^7",
+    "@types/supertest": "^6",
+    "@types/node": "^22"
+  }
+}
